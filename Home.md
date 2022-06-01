@@ -26,5 +26,12 @@ _In a single page application,the client loads the whole application at once and
 ### _Advantages_
 * _reduces initial loading time._
 * _reduce initial network bandwidth._
-
+### Suspense component
+Suspense component is wrapped around <Route> component with a fallback attribute that contains the component to be rendered in case of low network bandwidth until the actual component is rendered.\
+`import { Spinner } from "react-bootstrap";`\
+`const Loading = () => {`\
+    `return (<Spinner animation="border" variant="primary" />);`\
+`}`\
+`export default Loading;`\
+`<Suspense fallback={<Loading />}`\
 
