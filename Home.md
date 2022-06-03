@@ -35,3 +35,18 @@ Suspense component is wrapped around <Route> component with a fallback attribute
 `export default Loading;`\
 `<Suspense fallback={<Loading />}`\
 
+# Day 3
+## Objective
+* creating signin and logout component.
+* creating separate pages for user and visitor.
+* Flow (visitor page on opening -> signin -> user page -> logout -> visitor)
+* adding httpcookie to store login activity of the user to remember the user and avoid multiple signins'.
+## app flow
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
